@@ -1,0 +1,10 @@
+# Engineering Exploration
+## Student Information
+
+1.  Student name: Sarvesh Desai
+1.  Student USN : 01FE23BAR043
+1.  Student DOB : 25/08/2005
+1.  Student e-mail: 01fe23bar043@kletech.ac.in
+
+picture of course project:
+![Stacking bot ](https://www.avanti-conveyors.co.uk/images/uploads/equipment/134/img_3179__large.jpg) 
