@@ -3,3 +3,19 @@
 ### Forklift Stacking Bot
 ### **Need Statement**
 Develop a forklift stacking robot with a durable body, fast and smooth movement, compact design (15in x 9in x 5in), automatic operation, and brown color. It must handle 5-10kg loads, cost within 25k, and be delivered within one month. must have LED and battery indicators, along with sensors for overheating.
+
+### Client-Desiginer Interaction
+| Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
+|-------|----------------------|---------|------------|-------------|-----------|
+| 1.    | How can we help you? | I am looking for a Forllift stacking bot. |       |      |      |
+| 2.    | Do you want an Automatic bot? | Yes.| :heavy_check_mark: | | | 
+| 3.    | What would you like the dimensions to be? | 15in x 9in x 5in | | :heavy_check_mark: | |
+| 4.    | What is the range of load you will be lifting? | 5 - 10kg | | :heavy_check_mark: | |
+| 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
+| 6.    | How much is your budget? | It should be within 25k. | | :heavy_check_mark: | |
+| 7.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
+| 8.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
+| 9.    | What type of Indications do you need? | We want Visual or Audio Indication. |  | | :heavy_check_mark: |
+| 10.   | What is the duration you want us to prepare your bot | Within a Month. | | :heavy_check_mark: | |
+| 11.   | Do you want a stationary bot or Mobile bot? | We want a Moblie bot. | | | :heavy_check_mark: |
+| 12.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
