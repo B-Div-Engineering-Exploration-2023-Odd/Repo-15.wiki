@@ -26,6 +26,8 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 |-------------------------------------|---------------------------------------|
 |Functioning Stacking bot | Turning on/off |
 | | Moving from one place to another. |
+| | Sensing of Overheating |
+| | Indication of Overheating |
 ### Function Tree
 ![Function Tree1](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/c506be84-ebd8-46b7-804d-781d7e6806ce)
 
