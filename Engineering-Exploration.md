@@ -1,4 +1,4 @@
-# **Forklift Stacking Bot**
+* # **Forklift Stacking Bot**
 ## Gathering Pertinent Information
 ### **Need Statement**
 Develop a forklift stacking robot with a durable body, fast and smooth movement, compact design (15in x 9in x 5in), automatic operation, and brown color. It must handle 5-10kg loads, cost within 25k, and be delivered within one month. must have LED and battery indicators, along with sensors for overheating.
@@ -34,4 +34,4 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 ### Function Tree
 ![Function Tree](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/37a3e044-2a3f-4d4f-ace7-3adc290268cb)
 
- 
+ ### Morphological Chart
