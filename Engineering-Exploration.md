@@ -37,7 +37,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
  ### Morphological Chart
 | Functions/Sub-functions | Means 1 | Means 2 | Means 3 |
 |-------------------------|---------|---------|---------|
-| Controlling Movement of Bot | Remote Control | Bluetooth | Arduino | 
+| Controlling Movement of Bot | Remote Control | Bluetooth(Mobile App) | Arduino | 
 | Movement of Fork | Hydraulic | Pneaumatic | Electric |
 |Sensing of Overheating | Thermal Sensor | Thermometer | Thermistors |
 | Indication for On/Off | LED | Audio | Mobile Notification |
