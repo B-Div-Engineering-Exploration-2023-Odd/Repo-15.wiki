@@ -12,12 +12,12 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 4.    | What is the range of load you will be lifting? | 5 - 10kg | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
 | 6.    | How much is your budget? | It should be within 25k. | | :heavy_check_mark: | |
-| 7.    | Do you want AC or DC power supply | We want DC power supply. | | :heavy_check_mark: | |
+| 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
 | 8.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
 | 9.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
 | 10.    | What type of Indications do you need? | We want Visual or Audio Indication. |  | | :heavy_check_mark: |
-| 11.   | What is the duration you want us to prepare your bot | Within a Month. | | :heavy_check_mark: | |
+| 11.   | What is the duration you want us to prepare your bot? | Within a Month. | | :heavy_check_mark: | |
 | 12.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
 | 13.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
-| 14.   | Do you want battery indiction? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
+| 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
 
