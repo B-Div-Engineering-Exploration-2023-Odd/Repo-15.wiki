@@ -19,3 +19,4 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 10.   | What is the duration you want us to prepare your bot | Within a Month. | | :heavy_check_mark: | |
 | 11.   | Do you want a stationary bot or Mobile bot? | We want a Moblie bot. | | | :heavy_check_mark: |
 | 12.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
+| 13.   | Do you want battery indiction? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
