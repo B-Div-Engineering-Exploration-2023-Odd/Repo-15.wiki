@@ -43,7 +43,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | Indication for On/Off | LED | Audio | Mobile Notification |
 | Indication of Battery | LED | Mobile App | Audio |
 | Indication Of Overheating | LED | Haptic Feedback | Mobile Notification |
-| Indication for procress Start/Stop | Mobile App | LED | Audio |
+| Indication for process Start/Stop | Mobile App | LED | Audio |
 
 ### Design Concepts
 
