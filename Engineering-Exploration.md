@@ -30,4 +30,8 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 *  Indication for overheating. 
 *  Handling of object.
 *  Movement of fork.
+
+### Function Tree
+![Function Tree](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/37a3e044-2a3f-4d4f-ace7-3adc290268cb)
+
  
