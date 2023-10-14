@@ -1,0 +1,6 @@
+Student name: Usaid Ahmed
+Student USN : 01FE23BAR041
+Student DOB : 27/08/2004
+Student e-mail: [01fe23bar041@kletech.ac.in](mailto:01fe23bar041@kletech.ac.in)
+picture of course project:
+![istockphoto-1157091783-612x612](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/f4f6bbea-92eb-4ef3-9da1-eb7e97ddf3c3)
