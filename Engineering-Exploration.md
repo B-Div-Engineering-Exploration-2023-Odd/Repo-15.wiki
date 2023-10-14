@@ -23,11 +23,11 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 
 ### Function List
 
-1. Turning on and off. 
-1. Moving from one place to another.
-1. Indication for battery. 
-1. Sensing of overheating.
-1. Indication for overheating. 
-1. Handling of object.
-1. Movement of fork.
+*  Turning on and off. 
+*  Moving from one place to another.
+*  Indication for battery. 
+*  Sensing of overheating.
+*  Indication for overheating. 
+*  Handling of object.
+*  Movement of fork.
  
