@@ -1,2 +1,1 @@
-# Engineering Exploration
-## Forklift Stacking Bot
+# Forklift Stacking Bot
