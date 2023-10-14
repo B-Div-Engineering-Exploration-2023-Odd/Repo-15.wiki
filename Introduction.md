@@ -1,5 +1,4 @@
-# Engineering Exploration
-## Student Information
+#  Student Information
 
 1.  Student name: Sarvesh Desai
 1.  Student USN : 01FE23BAR043
@@ -18,9 +17,4 @@ picture of course project:
 picture of course project:
 
 ![istockphoto-1157091783-612x612](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/b7cdafc7-a735-42c3-b684-3ebbbf238a54)
-
-| Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
-|-------| ----------------------|---------|------------|-------------|-----------|
-| 1.    | What is your name?    | Usaid    | :heavy_check_mark: |
-
 
