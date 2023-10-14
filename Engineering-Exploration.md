@@ -67,5 +67,10 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 
 #### Concept 4-Narrow Aisle Forklift Bot:
 
+-
+
+![WhatsApp Image 2023-10-14 at 10 36 09 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/b1faaba0-ca21-4c6e-a790-afeda5768e71)
+
+
 
 
