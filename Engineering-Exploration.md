@@ -21,3 +21,4 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 13.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
 | 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
 
+### Function List
