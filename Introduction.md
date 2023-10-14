@@ -14,7 +14,3 @@ picture of course project:
 1.  **Student DOB** : 27/08/2004
 1. **Student e-mail**: 01fe23bar041@kletech.ac.in
 
-picture of course project:
-
-![istockphoto-1157091783-612x612](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/b7cdafc7-a735-42c3-b684-3ebbbf238a54)
-
