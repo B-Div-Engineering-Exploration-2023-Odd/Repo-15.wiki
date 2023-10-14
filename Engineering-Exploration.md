@@ -15,7 +15,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
 | 8.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
 | 9.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
-| 10.    | What type of Indications do you need? | We want Visual or Audio Indication. |  | | :heavy_check_mark: |
+| 10.   | What type of Indications do you need? | We want Visual or Audio Indication. |  | | :heavy_check_mark: |
 | 11.   | What is the duration you want us to prepare your bot? | Within a Month. | | :heavy_check_mark: | |
 | 12.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
 | 13.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
@@ -38,7 +38,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | Functions/Sub-functions | Means 1 | Means 2 | Means 3 |
 |-------------------------|---------|---------|---------|
 | Controlling Movement of Bot | Remote Control | Bluetooth(Mobile App) | Arduino | 
-| Movement of Fork | Hydraulic | Pneaumatic | Electric |
+| Movement of Fork | Hydraulic | Pneumatic | Electric motor|
 | Sensing of Overheating | Thermal Sensor | Thermometer | Thermistors |
 | Indication for On/Off | LED | Audio | Mobile Notification |
 | Indication of Battery | LED | Mobile App | Audio |
