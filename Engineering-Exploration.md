@@ -46,12 +46,19 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | Indication for procress Start/Stop | Mobile App | LED | Audio |
 
 ### Design Concepts
+
 #### Concept 1-Telescopic(overhead) Forklift Bot:
+
 ![P_20231014_215921_1](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/6dcc0407-fc92-41e4-acdc-fa618f60990f)
+
 #### Concept 2-Arduino Board Forklift Bot:
+
 ![IMG-20231014-WA0012](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/7fe545b2-de28-46a9-9682-89ff63721e72)
+
 #### Concept 3-Basic Forklift Bot:
+
 ![IMG-20231014-WA0008 (1)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/32e4ca96-15f6-4823-a614-e2708f387e7f)
+
 #### Concept 4-Narrow Aisle Forklift Bot:
 
 
