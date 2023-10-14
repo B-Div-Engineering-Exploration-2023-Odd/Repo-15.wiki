@@ -22,3 +22,12 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
 
 ### Function List
+
+1. Turning on and off. 
+1. Moving from one place to another.
+1. Indication for battery. 
+1. Sensing of overheating.
+1. Indication for overheating. 
+1. Handling of object.
+1. Movement of fork.
+ 
