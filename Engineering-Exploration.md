@@ -21,16 +21,11 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 13.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
 | 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
 
-### Function List
-
-*  Turning on and off. 
-*  Moving from one place to another.
-*  Indication for battery. 
-*  Sensing of overheating.
-*  Indication for overheating. 
-*  Handling of object.
-*  Movement of fork.
-
+### Functions from Client and Designer Perspective
+| Functions from Client's Perspective |Functions from Desiginer's Perspective |
+|-------------------------------------|---------------------------------------|
+|Functioning Stacking bot | Turning on/off |
+| | Moving from one place to another. |
 ### Function Tree
 ![Function Tree1](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/c506be84-ebd8-46b7-804d-781d7e6806ce)
 
