@@ -32,9 +32,16 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 *  Movement of fork.
 
 ### Function Tree
-![Function Tree](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/37a3e044-2a3f-4d4f-ace7-3adc290268cb)
+![Function Tree1](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/c506be84-ebd8-46b7-804d-781d7e6806ce)
 
  ### Morphological Chart
 | Functions/Sub-functions | Means 1 | Means 2 | Means 3 |
 |-------------------------|---------|---------|---------|
 | Controlling Movement Of Bot | Remote Control | Bluetooth | Arduino | 
+| Movement Of Fork | Hydraulic | Pneaumatic | Electric |
+|Sensing of Overheating | Thermal Sensor | Thermometer | Thermistors |
+| Indication for on/off | LED | Audio | Mobile Notification |
+| Indication of Overheating | LED | Mobile Notification | Audio |
+| Indication Of Overheating | LED | Haptic Feedback | Mobile Notification |
+| Indication for procress Start/Stop | Mobile Notification | LED | Audio |
+
