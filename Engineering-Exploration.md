@@ -41,7 +41,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | Movement of Fork | Hydraulic | Pneaumatic | Electric |
 |Sensing of Overheating | Thermal Sensor | Thermometer | Thermistors |
 | Indication for On/Off | LED | Audio | Mobile Notification |
-| Indication of Battery | LED | Mobile app | Audio |
+| Indication of Battery | LED | Mobile App | Audio |
 | Indication Of Overheating | LED | Haptic Feedback | Mobile Notification |
-| Indication for procress Start/Stop | Mobile app | LED | Audio |
+| Indication for procress Start/Stop | Mobile App | LED | Audio |
 
