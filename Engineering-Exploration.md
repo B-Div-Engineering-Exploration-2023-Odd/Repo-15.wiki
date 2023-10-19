@@ -1,17 +1,17 @@
 # **Forklift Stacking Bot**
 ## Gathering Pertinent Information
 ### **Need Statement**
-Develop a forklift stacking robot with a durable body, fast and smooth movement, compact design (30cm x 25cm x 10cm), automatic operation, and brown color. It must handle 5-10kg loads, cost within 25k and be delivered within one month. must have LED and battery indicators, along with sensors for overheating.
+Develop a user control forklift stacking robot with a durable body, fast and smooth movement, compact design (30cm x 25cm x 10cm), It must handle 500g loads, cost within 5k and be delivered within one month. must have LED and battery indicators, along with obstacles sensing.
 
 ### Client-Designer Interaction
 | Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
 |-------|----------------------|---------|------------|-------------|-----------|
 | 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
-| 2.    | Do you want an Automatic bot? | Yes.| :heavy_check_mark: | | | 
+| 2.    | What is the size of load box? | 10cmx10cmx10cm |  | :heavy_check_mark: | | 
 | 3.    | What would you like the dimensions to be? | 35cm x 35cm x 35cm | | :heavy_check_mark: | |
 | 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
-| 6.    | How much is your budget? | It should be within 25k. | | :heavy_check_mark: | |
+| 6.    | How much is your budget? | It should be within 5k. | | :heavy_check_mark: | |
 | 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
 | 8.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
 | 9.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
@@ -37,7 +37,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
  ### Morphological Chart
 | Functions/Sub-functions | Means 1 | Means 2 | Means 3 |
 |-------------------------|---------|---------|---------|
-| Controlling Movement of Bot | Remote Control | Bluetooth(Mobile App) | Arduino | 
+| Controlling Movement of Bot | Remote Control  | Bluetooth(Mobile App) |  | 
 | Movement of Fork | Hydraulic | Pneumatic | Electric motor|
 | Sensing of Obstacles | IR sensors | Photo electric | Ultrasonic |
 | Indication for On/Off | LED | Audio | Mobile Notification |
