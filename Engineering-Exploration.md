@@ -44,9 +44,8 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 
 ### Design Concepts
 
-#### Concept 1-Telescopic(overhead) Forklift Bot:
+#### Design Concept 1:
 
-A telescopic forklift, uses boom lift cylinders for height and reach, while extension cylinders enable adaptability. The fork attachment at the boom's end facilitates efficient lifting and transporting of loads.
 
 ![P_20231019_190021](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/e5bf7392-3b7f-4156-8233-9241aab8c758)
 
@@ -55,20 +54,20 @@ A telescopic forklift, uses boom lift cylinders for height and reach, while exte
 
 
 
-#### Concept 2-Arduino Board Forklift Bot:
+#### Design Concept 2:
 
-An Arduino-enhanced forklift showcases advanced material handling, utilizing pulleys for precise lifting and wheels for smooth mobility.
-
-
-
-#### Concept 3-Basic Forklift Bot:
-
-Forklifts with pulleys for force, motors for power, and wheels for agile navigation.
+![WhatsApp Image 2023-10-19 at 8 48 26 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/cce09609-17ed-41e9-89ac-34bc8c83a58a)
 
 
-#### Concept 4-Narrow Aisle Forklift Bot:
 
-Narrow aisle forklifts, engineered for space optimization, leverage chain pulleys to enhance lifting precision. With streamlined forks and agile wheels, they navigate confined spaces.
+#### Design Concept 3:
+
+![WhatsApp Image 2023-10-19 at 8 35 33 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/97183ecd-c039-494a-bba9-ec5bf6d3515f)
+
+
+#### Design Concept 4:
+![WhatsApp Image 2023-10-19 at 8 53 26 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/d4211f14-fdb6-4709-80ee-6d783b9bd1c4)
+
 
 ### Function clustering :
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/33be7e26-c618-4e04-a18c-ff7a1f562ce7)
