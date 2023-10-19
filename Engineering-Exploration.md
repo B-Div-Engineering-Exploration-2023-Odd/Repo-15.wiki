@@ -8,7 +8,15 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 |-------|----------------------|---------|------------|-------------|-----------|
 | 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
 | 2.    | What is the size of load box? | 10cmx10cmx10cm |  | :heavy_check_mark: | | 
+| 3.    | What would you like ### Client-Designer Interaction
+| Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
+|-------|----------------------|---------|------------|-------------|-----------|
+| 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
+| 2.    | What is the size of load box? | 10cmx10cmx10cm |  | :heavy_check_mark: | | 
 | 3.    | What would you like the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
+| 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
+| 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
+| 6.    | How much is your budget? | It should be within the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
 | 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
 | 6.    | How much is your budget? | It should be within 5k rupees. | | :heavy_check_mark: | |
