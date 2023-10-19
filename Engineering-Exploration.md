@@ -66,7 +66,7 @@ An Arduino-enhanced forklift showcases advanced material handling, utilizing pul
 Forklifts with pulleys for force, motors for power, and wheels for agile navigation.
 
 
-#### Concept 4-Narrow :
+#### Concept 4:
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/e61630ca-b43a-46b8-8232-f92596f17201)
 
