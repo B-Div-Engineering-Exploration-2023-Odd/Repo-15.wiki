@@ -7,7 +7,9 @@
 | | Battery indications |
 | | Lifting of object |
 | | Placing of object | 
+
 ### Function Tree
+![Screenshot 2023-10-19 202852](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/61bd8320-6c88-472c-a5bc-782fadbadc78)
 
 
  ### Morphological Chart
@@ -18,3 +20,13 @@
 | Sensing of Obstacles | IR sensors | Photo electric | Ultrasonic | Camera based |
 | Indication of Battery | LED | Mobile App | Audio | Haptic Feedback |
 | Indication for process Start/Stop | Mobile App | LED | Audio | Haptic Feedback |
+
+### Selection of means for each concept:
+| Functions/Sub-functions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-------------------------|---------|---------|---------|---------|
+| Movement of Fork | Hydraulic | Screw jack | Screw Jack | Screw Jack |
+| Sensing of Object | Photoelectric | Camera based | Ultrasonic | IR sensor |
+| Indication |LED | Audio | LED | LED |
+| User Control | Mobile | Remote Control | Joystick | Wifi |
+
+
