@@ -8,8 +8,8 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 |-------|----------------------|---------|------------|-------------|-----------|
 | 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
 | 2.    | Do you want an Automatic bot? | Yes.| :heavy_check_mark: | | | 
-| 3.    | What would you like the dimensions to be? | 15in x 9in x 5in | | :heavy_check_mark: | |
-| 4.    | What is the range of load you will be lifting? | 5 - 10kg | | :heavy_check_mark: | |
+| 3.    | What would you like the dimensions to be? | 35cm x 35cm x 35cm | | :heavy_check_mark: | |
+| 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
 | 6.    | How much is your budget? | It should be within 25k. | | :heavy_check_mark: | |
 | 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
@@ -18,7 +18,7 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 | 10.   | What type of Indications do you need? | We want Visual or Audio Indication. |  | | :heavy_check_mark: |
 | 11.   | What is the duration you want us to prepare your bot? | Within a Month. | | :heavy_check_mark: | |
 | 12.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
-| 13.   | Do you want sensors for overheating? | Yes. | | | :heavy_check_mark: |
+| 13.   | Do you want sensors for sensing obstacles? | Yes. | | | :heavy_check_mark: |
 | 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
 
 ### Functions from Client and Designer Perspective
@@ -26,23 +26,22 @@ Develop a forklift stacking robot with a durable body, fast and smooth movement,
 |-------------------------------------|---------------------------------------|
 |Functioning Stacking bot | Turning on/off |
 | | Moving from one place to another. |
-| | Sensing of Overheating |
-| | Indication of Overheating |
+| | Sensing of Obstacles |
 | | Battery indications |
 | | Lifting of object |
 | | Placing of object | 
 ### Function Tree
-![Function Tree1](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/c506be84-ebd8-46b7-804d-781d7e6806ce)
+![Screenshot 2023-10-19 084958](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/aa68d527-efff-4914-8d3d-4b97477b80b4)
+
 
  ### Morphological Chart
 | Functions/Sub-functions | Means 1 | Means 2 | Means 3 |
 |-------------------------|---------|---------|---------|
 | Controlling Movement of Bot | Remote Control | Bluetooth(Mobile App) | Arduino | 
 | Movement of Fork | Hydraulic | Pneumatic | Electric motor|
-| Sensing of Overheating | Thermal Sensor | Thermometer | Thermistors |
+| Sensing of Obstacles | IR sensors | Photo electric | Ultrasonic |
 | Indication for On/Off | LED | Audio | Mobile Notification |
 | Indication of Battery | LED | Mobile App | Audio |
-| Indication Of Overheating | LED | Haptic Feedback | Mobile Notification |
 | Indication for process Start/Stop | Mobile App | LED | Audio |
 
 ### Design Concepts
