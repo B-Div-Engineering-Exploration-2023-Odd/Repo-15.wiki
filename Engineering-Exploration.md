@@ -42,11 +42,17 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 | Indication of Battery | LED | Mobile App | Audio | Haptic Feedback |
 | Indication for process Start/Stop | Mobile App | LED | Audio | Haptic Feedback |
 
+### Selection of means for each concept:
+| Functions/Sub-functions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|-------------------------|---------|---------|---------|---------|
+| Movement of Fork | Hydraulic | Screw jack | Screw Jack | Screw Jack |
+| Sensing of Object | Photoelectric | Camera based | Ultrasonic | IR sensor |
+| Indication |LED | Audio | LED | LED |
+| User Control | Mobile | Remote Control | Joystick | Wifi |
+
 ### Design Concepts
 
 #### Concept 1-Telescopic(overhead) Forklift Bot:
-
-A telescopic forklift, uses boom lift cylinders for height and reach, while extension cylinders enable adaptability. The fork attachment at the boom's end facilitates efficient lifting and transporting of loads.
 
 ![P_20231019_190021](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/e5bf7392-3b7f-4156-8233-9241aab8c758)
 
@@ -72,6 +78,7 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 
 ## Concept Selection : 
 | Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-------------------|---------|---------|---------|---------|-------|
 
 
 ### Function clustering :
