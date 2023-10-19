@@ -50,7 +50,8 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 
 A telescopic forklift, uses boom lift cylinders for height and reach, while extension cylinders enable adaptability. The fork attachment at the boom's end facilitates efficient lifting and transporting of loads.
 
-![P_20231019_185754](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/73ad2844-d8a4-4137-83cb-04968694156d)
+![P_20231019_190021](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/e5bf7392-3b7f-4156-8233-9241aab8c758)
+
 ##### Internal part:
 ![P_20231019_185754](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/1d2b18e3-cab8-4007-a593-91f9b9d4b06e)
 
