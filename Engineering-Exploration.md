@@ -1,7 +1,7 @@
 # **Forklift Stacking Bot**
 ## Gathering Pertinent Information
 ### **Need Statement**
-Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design.It must handle 500g of load of size 10cm x 10cm x 10cm , cost within 5k rupees  and be delivered within one month, along with sensors for sensing obstacles etc.and indicators for indication of battery.
+Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design. It must handle 500g of load of size 10cm x 10cm x 10cm, cost within 5k rupees and be delivered within one month, along with sensors for sensing obstacles etc. And indicators for indication of battery.
 
 ### Client-Designer Interaction
 | Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
