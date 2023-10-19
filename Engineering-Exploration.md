@@ -31,7 +31,6 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 | | Lifting of object |
 | | Placing of object | 
 ### Function Tree
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/fc05c036-09d4-4234-8ee6-ee6e86a17ca1)
 
 
  ### Morphological Chart
@@ -71,6 +70,7 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 
 Narrow aisle forklifts, engineered for space optimization, leverage chain pulleys to enhance lifting precision. With streamlined forks and agile wheels, they navigate confined spaces.
 
-
+### Function clustering :
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/33be7e26-c618-4e04-a18c-ff7a1f562ce7)
 
 
