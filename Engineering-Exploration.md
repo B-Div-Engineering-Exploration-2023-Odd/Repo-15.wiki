@@ -31,8 +31,7 @@ Design a user controlled forklift stacking robot with a durable body, fast and s
 | | Lifting of object |
 | | Placing of object | 
 ### Function Tree
-![Screenshot 2023-10-19 092042](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/b40ac9f4-a360-49e4-a5e0-72d86cec0660)
-
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/fc05c036-09d4-4234-8ee6-ee6e86a17ca1)
 
 
  ### Morphological Chart
