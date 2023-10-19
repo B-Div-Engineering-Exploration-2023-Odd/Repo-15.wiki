@@ -70,6 +70,9 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/e61630ca-b43a-46b8-8232-f92596f17201)
 
+## Concept Selection : 
+| Design objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+
 
 ### Function clustering :
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/33be7e26-c618-4e04-a18c-ff7a1f562ce7)
