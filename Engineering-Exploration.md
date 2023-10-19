@@ -11,7 +11,7 @@ Develop a user control forklift stacking robot with a durable body, fast and smo
 | 3.    | What would you like the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
 | 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
-| 6.    | How much is your budget? | It should be within 5k. | | :heavy_check_mark: | |
+| 6.    | How much is your budget? | It should be within 5k rupees. | | :heavy_check_mark: | |
 | 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
 | 8.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
 | 9.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
