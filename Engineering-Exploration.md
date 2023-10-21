@@ -96,7 +96,7 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 |------------|---------|
 |Safety| 08 |
 |Ease Of Use| 09 |
-|Portablity|5|
+|Portablity|05|
 |Use Of Standard Parts | 08 |
 |Cost|08| 
 
