@@ -3,11 +3,6 @@
 |-------|----------------------|---------|------------|-------------|-----------|
 | 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
 | 2.    | What is the size of load box? | 10cmx10cmx10cm |  | :heavy_check_mark: | | 
-| 3.    | What would you like ### Client-Designer Interaction
-| Sl No.| Questions To Be Asked | Answers | Objectives | Constraints | Functions |
-|-------|----------------------|---------|------------|-------------|-----------|
-| 1.    | How can we help you? | I am looking for a Forklift stacking bot. |       |      |      |
-| 2.    | What is the size of load box? | 10cmx10cmx10cm |  | :heavy_check_mark: | | 
 | 3.    | What would you like the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
 | 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
@@ -23,9 +18,9 @@
 | 12.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
 | 13.   | Do you want sensors for sensing obstacles? | Yes. | | | :heavy_check_mark: |
 | 14.   | Do you want battery indication? | Yes, We want LED battery  indication. | | | :heavy_check_mark: | 
-
+| 15.   | will you be stacking your packages vertically or horizontally| horizontally | | | | 
 
 
 
 ## **Need Statement**
-Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design. It must handle 500g of load of size 10cm x 10cm x 10cm, cost within 5k rupees and be delivered within one month, along with sensors for sensing obstacles etc. And indicators for indication of battery.
+Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design. It must handle 500g of load of size 10cm x 10cm x 10cm, cost within 5k rupees \and be delivered within one month. it has to sense obstacles ,indicate low  battery and stack the packages horizontally. 
