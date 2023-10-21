@@ -6,17 +6,16 @@
 | 3.    | What would you like the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
 | 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
 | 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
-| 6.    | How much is your budget? | It should be within the dimensions to be? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
-| 4.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
-| 5.    | What is the colour you would prefer for your machine? | Brown or Black | | :heavy_check_mark: | |
-| 6.    | How much is your budget? | It should be within 5k rupees. | | :heavy_check_mark: | |
-| 7.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
-| 8.    | Do want long Battery life? | Yes. | :heavy_check_mark: | |
-| 9.    | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
-| 10.   | What type of Indications do you need? | Any type |  | | :heavy_check_mark: |
-| 11.   | What is the duration you want us to prepare your bot? | Within a Month. | | :heavy_check_mark: | |
-| 12.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
-| 13.   | Do you want sensors for sensing obstacles? | Yes. | | | :heavy_check_mark: |
+| 6.    | How much should be  the dimensions? | 30cm x 25cm x 10cm | | :heavy_check_mark: | |
+| 7.    | What is the range of load you will be lifting? | 500g | | :heavy_check_mark: | |
+| 8.    | How much is your budget? | It should be within 5k rupees. | | :heavy_check_mark: | |
+| 9.    | Do you want AC or DC power supply ?| We want DC power supply. | | :heavy_check_mark: | |
+| 10.   | Do want long Battery life? | Yes. | :heavy_check_mark: | |
+| 11.   | Do you want indication in your Machine? | Yes. | :heavy_check_mark: | | |
+| 12.   | What type of Indications do you need? | Any type |  | | :heavy_check_mark: |
+| 13.   | What is the duration you want us to prepare your bot? | Within a Month. | | :heavy_check_mark: | |
+| 11.   | Do you want a stationary bot or Mobile bot? | We want a Mobile bot. | | | :heavy_check_mark: |
+| 12.   | Do you want sensors for sensing obstacles? | Yes. | | | :heavy_check_mark: |
 | 14.   | Do you want battery indication? | Yes. | | | :heavy_check_mark: | 
 | 15.   | Will you be stacking your packages vertically or horizontally| Horizontally | |:heavy_check_mark: | | 
 
