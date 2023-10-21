@@ -91,5 +91,13 @@ Forklifts with pulleys for force, motors for power, and wheels for agile navigat
 
 ### Function clustering :
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/33be7e26-c618-4e04-a18c-ff7a1f562ce7)
+### Assigning weight to Objectives
+| Objectives | Weights |
+|------------|---------|
+|Safety| 08 |
+|Ease Of Use| 09 |
+|Portablity|5|
+|Use Of Standard Parts | 08 |
+|Cost|08| 
 
 
