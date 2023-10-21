@@ -24,7 +24,7 @@
 ### Selection of means for each concept:
 | Functions/Sub-functions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |-------------------------|---------|---------|---------|---------|
-| Movement of Fork | Hydraulic | Screw jack | Screw Jack | Screw Jack |
+| Movement of Fork | Hydraulic | Screw jack | Linear Actuators | Screw Jack |
 | Sensing of Object | Photoelectric | Camera based | Ultrasonic | IR sensor |
 | Indication |LED | Audio | LED | LED |
 | User Control | Mobile | Remote Control | Joystick | Wifi |
