@@ -42,7 +42,7 @@
 ||Use Of Standard Parts|DATUM|-|
 ||Cost|DATUM|-|
 |2|Safety|16|It has an overhead protective case.|
-||Ease Of Use|9|Remote control makes it easier to control the bot|
+||Ease Of Use|9|Remote control makes it easier to control the bot.|
 ||Portability|10|It is lighter and compact|
 ||Use Of Standard Parts|8|The parts are easily available in market|
 ||Cost|-6|The camera sensors makes it less cost effective.|
