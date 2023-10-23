@@ -48,7 +48,7 @@
 ||Cost|-6|The camera sensors makes it less cost effective.|
 |3|Safety|-16|It does ot have any protective case.|
 ||Ease Of Use|9|It can be controlled by Mobile.|
-||Portability|5|It is bulkier|
+||Portability|5|It is bulkier.|
 ||Use Of Standard Parts|8|There is less availibility of standard parts|
 ||Cost|6|Cost is less because no casing is used|
 |4|Safety|-8|It does ot have any protective case|
