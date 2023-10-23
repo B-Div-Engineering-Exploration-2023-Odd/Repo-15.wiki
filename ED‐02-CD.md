@@ -27,6 +27,6 @@
 | Movement of Fork | Hydraulic | Screw jack | Linear Actuators | Screw Jack |
 | Sensing of Object | Photoelectric | Camera based | Ultrasonic | IR sensor |
 | Indication |LED | Audio | LED | LED |
-| User Control | Mobile | Remote Control | Joystick | Wifi |
+| User Control | Mobile | RemoteControl | Joystick | Wifi |
 
 
