@@ -18,7 +18,7 @@
 |Subsystem 2|Subsystem 1|Subsystem 3|Subsystem 4|
 |---------|------------|------------|-----------|
 |Spatial|-|-|-|-|
-|Data|Yes|Yes|-|-|
+|Data|Yes|-|yes|-|
 |Material|-|-|-|-|
 
 |Subsystem 3|Subsystem 1|Subsystem 2|Subsystem 4|
