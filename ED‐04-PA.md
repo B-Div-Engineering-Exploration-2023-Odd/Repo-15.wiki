@@ -3,9 +3,9 @@
 ##### Subsystem List
 |Sl no.|Subsystem|
 |------|---------|
-|1|Movement|
-|2|Indication|
-|3|Sensing|
+|1|Movement Unit|
+|2|Indication Unit|
+|3|Sensing Unit|
 |4|Control Unit| 
 #### Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
