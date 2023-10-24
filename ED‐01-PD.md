@@ -22,4 +22,4 @@
 
 
 ## **Need Statement**
-Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design. It must handle 500g of load of size 10cm x 10cm x 10cm, cost within 5k rupees \and be delivered within one month. it has to sense obstacles ,indicate low  battery and stack the packages horizontally. 
+Design a user controlled forklift stacking robot with a durable body, fast and smooth movement, compact design. It must handle 500g of load of size 10cm x 10cm x 10cm, cost within 5k rupees and be delivered within one month. It has to sense obstacles, indicate low  battery and stack the packages horizontally. 
