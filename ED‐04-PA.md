@@ -10,8 +10,8 @@
 #### Interaction Details
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |---------|------------|------------|-----------|
-|Spatial|-|-|Yes|-|-|
-|Data|Yes|-|-|-|
+|Spatial|-|-|-|-|-|
+|Data|Yes|-|yes|-|
 |Material|-|-|-|-|
 
 
