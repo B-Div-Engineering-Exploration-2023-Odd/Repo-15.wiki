@@ -32,9 +32,9 @@
 # Bill Of Materials
 |Sl No|Part Name|Name of Consumable|Specification|Quantity|
 |-----|---------|------------------|---------|------------|
-|1|Forklift frame|Acrylic Sheet|20x20x2cm|1|
-|2|Chasis|Acrylic Sheet|40x30x5cm|1|
-|3|Mainframe|Acrylic Sheet|20x20x3cm|1|
+|1|Forklift frame|Acrylic Sheet|5x20x15cm|1|
+|2|Chasis|Acrylic Sheet|35x20x15cm|1|
+|3|Mainframe|Acrylic Sheet|35x22x15cm|1|
 |4|Wheels|Off the Self Components|6cm in Diameter|4|
 |5|Motor Drive|Off the Self Components|L298N|3|
 |6|Arduino Mega|Off the Self Components|2560|1|
