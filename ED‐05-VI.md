@@ -26,7 +26,9 @@
 ## Subsystem 3 - Movement Of Bot.
 ![Untitled Diagram drawio (1)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/bf4484fc-a02e-48e7-9b83-8d6844f3b712)
 
-## Subsystem 4 - 
+## Subsystem 4 - Movement of forks.
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/08b0f97e-aa21-47fb-970f-c127ef0167e3)
+
 # Bill Of Materials
 |Sl No|Part Name|Name of Consumable|Specification|Quantity|
 |-----|---------|------------------|---------|------------|
