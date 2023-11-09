@@ -1,5 +1,14 @@
+# 2D Models Of Components
+## Subsystem 1 - Bluetooth phone control
+## Subsystem 2 - Body of the forklift
+## Subsystem 3 - Movement Of Bot.
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/9712f6a9-05e9-483a-9778-9ebd972543df)
+## Subsystem 4 - Movement of forks
 # 3D Models Of Components
 ## Subsystem 1 - Bluetooth phone control 
+![Full view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/2f66af44-1710-4def-a4b8-b3e91184ae5b)
+!Front view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/ef0a4925-fbcf-4d02-872f-3870cbff9ab4)
+![Side view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/2c95431d-3918-4240-9b20-f3e9d23d6762)
 ## Subsystem 2 - Body of the forklift
 ## Subsystem 3 - Movement Of Bot.
 ### Top View:
@@ -9,8 +18,6 @@
 ### Bottom View:
 ![Bottom View](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/88025988-01ae-4401-9a0c-06a3c5bf1987)
 ## Subsystem 4 - Movement of forks
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/fd911c2b-f304-4cec-af45-a1ec9a5c54c4)
-
 # Circuit Diagrams
 ## Subsystem 1 - Bluetooth phone control
 ![WhatsApp Image 2023-11-09 at 12 14 32 AM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/a10a8926-1c5a-41ac-9370-45be7ae1fdcb)
@@ -24,17 +31,18 @@
 ![WhatsApp Image 2023-11-07 at 8 52 09 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/a76f20d1-c654-4ee3-9d2c-057b9490eda3) 
 # Flow Charts
 ## Subsystem 1 - Bluetooth phone control
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/632a43cf-a0e6-440e-a267-58543a6f9c6e)
 ## Subsystem 2 - Body of the forklift
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/f8603266-1e40-4c74-9640-b23ba9afca45)
 ## Subsystem 3 - Movement Of Bot.
 ![Untitled Diagram drawio (1)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/bf4484fc-a02e-48e7-9b83-8d6844f3b712)
-
 ## Subsystem 4 - Movement of forks.
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/08b0f97e-aa21-47fb-970f-c127ef0167e3)
 
 # Bill Of Materials
 |Sl No|Part Name|Name of Consumable|Specification|Quantity|
 |-----|---------|------------------|---------|------------|
-|1|Forklift frame|Acrylic Sheet|3x15x15cm|1|
+|1|Forklift frame|Acrylic Sheet|5x20x15cm|1|
 |2|Chasis|Acrylic Sheet|35x20x15cm|1|
 |3|Mainframe|Acrylic Sheet|35x22x15cm|1|
 |4|Wheels|Off the Self Components|6cm in Diameter|4|
