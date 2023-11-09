@@ -15,6 +15,8 @@
 ### Bottom View:
 ![Bottom View](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/88025988-01ae-4401-9a0c-06a3c5bf1987)
 ## Subsystem 4 - Movement of forks
+![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147071675/3410c692-623b-4957-a069-d39cc5c5c04c)
+
 # Circuit Diagrams
 ## Subsystem 1 - Bluetooth phone control
 ![WhatsApp Image 2023-11-09 at 12 14 32 AM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/a10a8926-1c5a-41ac-9370-45be7ae1fdcb)
