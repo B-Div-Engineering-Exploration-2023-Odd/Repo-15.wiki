@@ -6,8 +6,11 @@
 ## Subsystem 4 - Movement of forks
 # 3D Models Of Components
 ## Subsystem 1 - Bluetooth phone control 
+### Full View:
 ![Full view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/2f66af44-1710-4def-a4b8-b3e91184ae5b)
+### Front View:
 ![Front view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/ef0a4925-fbcf-4d02-872f-3870cbff9ab4)
+### Side View
 ![Side view](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147125069/2c95431d-3918-4240-9b20-f3e9d23d6762)
 ## Subsystem 2 - Body of the forklift
 ## Subsystem 3 - Movement Of Bot.
