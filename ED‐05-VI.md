@@ -1,12 +1,12 @@
 # 2D Models Of Components
-## Subsystem 1 - 
-## Subsystem 2 - 
+## Subsystem 1 - Bluetooth phone control
+## Subsystem 2 - Body of the forklift
 ## Subsystem 3 - Movement Of Bot.
 ![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/9712f6a9-05e9-483a-9778-9ebd972543df)
-## Subsystem 4 -
+## Subsystem 4 - Movement of forks
 # 3D Models Of Components
-## Subsystem 1 - 
-## Subsystem 2 - 
+## Subsystem 1 - Bluetooth phone control 
+## Subsystem 2 - Body of the forklift
 ## Subsystem 3 - Movement Of Bot.
 ### Top View:
 ![Top View](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/1a66749e-25e9-475b-b67b-e9406c95f5ea)
@@ -14,21 +14,21 @@
 ![Side View](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/bf80de6b-27ee-4db9-9e2c-c7c4384db32a)
 ### Bottom View:
 ![Bottom View](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/88025988-01ae-4401-9a0c-06a3c5bf1987)
-## Subsystem 4 -
+## Subsystem 4 - Movement of forks
 # Circuit Diagrams
-## Subsystem 1 - 
+## Subsystem 1 - Bluetooth phone control
 ![WhatsApp Image 2023-11-09 at 12 14 32 AM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/a10a8926-1c5a-41ac-9370-45be7ae1fdcb)
-## Subsystem 2 - 
+## Subsystem 2 - Body of the forklift
 ![WhatsApp Image 2023-11-09 at 12 10 53 AM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/23ef294f-3898-42aa-8c41-0945fe0cbd6b)
 ## Subsystem 3 - Movement Of Bot.
 ![WhatsApp Image 2023-11-08 at 9 05 47 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/c7674049-ec65-4b24-94ea-0705bbb669e7)
-## Subsystem 4 - 
+## Subsystem 4 - Movement of fork
 ![WhatsApp Image 2023-11-09 at 12 11 09 AM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/acf8c756-604a-4276-8fd4-3415e9c4205b)
 ## Full Circuit Connections
 ![WhatsApp Image 2023-11-07 at 8 52 09 PM](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/a76f20d1-c654-4ee3-9d2c-057b9490eda3) 
 # Flow Charts
-## Subsystem 1 - 
-## Subsystem 2 - 
+## Subsystem 1 - Bluetooth phone control
+## Subsystem 2 - Body of the forklift
 ## Subsystem 3 - Movement Of Bot.
 ![Untitled Diagram drawio (1)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo-15/assets/147054943/bf4484fc-a02e-48e7-9b83-8d6844f3b712)
 
